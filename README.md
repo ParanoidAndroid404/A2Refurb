@@ -137,3 +137,15 @@ Windows Setup copies everything under `sources\$OEM$\$1\` to `C:\` and `sources\
 ## Disclaimer
 
 Provided as-is. It erases disks by design. Test on a spare machine first.
+
+---
+
+## Support the project
+
+A2Refurb is free and always will be. I built it to take the boring, hours-long part of refurbishing laptops off my plate, and I'm sharing it in case it saves you time too.
+
+If it's saved you a few hours (or a few headaches), and you feel like chipping in, donations are appreciated but never expected. They help me keep testing on more laptop models and adding fixes.
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://paypal.me/WilliamWoods258)
+
+Can't donate? No problem. A ⭐ star on the repo, a bug report, or telling another refurbisher about it helps just as much.
