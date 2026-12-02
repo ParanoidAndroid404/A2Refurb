@@ -1,0 +1,3 @@
+Put the storage driver folder(s) here: the Intel RST / VMD "F6" driver for each laptop model
+(folders containing .inf, .sys and .cat files, e.g. iaStorVD.inf or iaStorAC.inf).
+A2-DiskPrep.cmd loads every .inf in this folder automatically during Windows Setup.

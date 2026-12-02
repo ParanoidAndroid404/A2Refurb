@@ -1,0 +1,9 @@
+# Never commit your real Wi-Fi password. Keep a private copy of A2Guest.xml outside the repo.
+A2Guest.local.xml
+# Logs copied to the USB during runs
+A2Refurb-Logs/
+A2-DiskPrep*.log
+# Storage drivers are vendor files; download them yourself
+usb/A2Drivers/Storage/*
+!usb/A2Drivers/Storage/PUT-STORAGE-DRIVERS-HERE.txt
+A2Guest-backups/
