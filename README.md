@@ -146,7 +146,7 @@ A2Refurb is free and always will be. I built it to take the boring, hours-long p
 
 If it's saved you a few hours (or a few headaches), and you feel like chipping in, donations are appreciated but never expected. They help me keep testing on more laptop models and adding fixes.
 
-[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://paypal.me/WilliamWoods258)
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://paypal.me/WilliamWoods258) - Developer
 
 ### Support A2 Computers – Ann Arbor, Michigan
 
