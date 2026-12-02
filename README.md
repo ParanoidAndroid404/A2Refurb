@@ -148,4 +148,10 @@ If it's saved you a few hours (or a few headaches), and you feel like chipping i
 
 [![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://paypal.me/WilliamWoods258)
 
+### Support A2 Computers – Ann Arbor, Michigan
+
+A2Refurb was built for the refurb bench at **A2 Computers in Ann Arbor, Michigan**. Show them some support, or leave them a good review!
+
+[![Support A2 Computers](https://img.shields.io/badge/Support-A2%20Computers-0070BA?logo=paypal)](https://www.paypal.com/ncp/payment/FG6MA5JNYR77Y)
+
 Can't donate? No problem. A ⭐ star on the repo, a bug report, or telling another refurbisher about it helps just as much.
